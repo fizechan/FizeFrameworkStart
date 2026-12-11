@@ -1,13 +1,12 @@
 <?php
 
-
 namespace App\Index\Controller;
 
-use Fize\Framework\Controller;
-use Fize\View\View;
+use Fize\Framework\Controller\CommonController;
+use Fize\Framework\Facade\View;
 
 
-class Index extends Controller
+class Index extends CommonController
 {
 
     public function index()
